@@ -30,7 +30,7 @@
 
 ## Decisões e porquês
 
-<!-- (1) Decisões da pessoa responsável: a pergunta, as opções e a resposta com as palavras dela. (2) Escolhas da IA, marcadas "(escolha da IA)", com o porquê. Decisão importante leva o número da D00N de 04-DECISOES.md. -->
+<!-- (1) Decisões da pessoa responsável: a pergunta, as opções e a resposta com as palavras dela. (2) Escolhas da IA, marcadas "(escolha da IA)", com o porquê. Decisão importante leva o número da D00N da pasta decisoes/. -->
 
 ## Verificação
 
@@ -52,4 +52,4 @@
 
 ## Como desfazer
 
-<!-- O que foi feito fora da pasta (publicar, compartilhar, enviar, gastar, apagar) e como reverter cada um. As mudanças nos arquivos se desfazem pelo histórico de versões do Drive. Escreva "Nenhuma ação fora da pasta." se não houve. -->
+<!-- O que foi feito fora da pasta (publicar, compartilhar, enviar, gastar, apagar) e como reverter cada um. As mudanças nos arquivos se desfazem pelo histórico de versões da pasta. Escreva "Nenhuma ação fora da pasta." se não houve. -->

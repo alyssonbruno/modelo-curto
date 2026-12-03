@@ -13,8 +13,8 @@ Nenhuma proteção basta sozinha. Cada uma pega o que a anterior deixou passar.
 |---|---|---|---|
 | 1. Regra escrita | Este arquivo e o `01-INSTRUCOES-PARA-IA.md` | Orienta a IA antes de ela agir | Não impede nada: depende de a IA ler e seguir |
 | 2. Conferência da pessoa responsável | A lista da seção 5, aplicada antes de pôr um arquivo na pasta | O dado pessoal, sensível ou sigiloso, antes de a IA ler | Depende de atenção. Um nome no meio de um texto longo passa |
-| 3. Permissões do Drive | O compartilhamento da pasta e o acesso dado à ferramenta de IA | Quem vê e quem altera a pasta | Não lê o conteúdo |
-| 4. Histórico de versões do Drive | Cada arquivo guarda as versões anteriores | O arquivo estragado ou apagado por engano volta | Não desfaz um envio, uma publicação nem um compartilhamento |
+| 3. Permissões de acesso à pasta | O compartilhamento da pasta e o acesso dado à ferramenta de IA | Quem vê e quem altera a pasta | Não lê o conteúdo |
+| 4. Histórico de versões da pasta | O serviço onde a pasta mora guarda as versões anteriores de cada arquivo | O arquivo estragado ou apagado por engano volta | Não desfaz um envio, uma publicação nem um compartilhamento |
 | 5. Revisão e aprovação | A pessoa responsável, que move para `entregas/` | O que nenhuma regra julga: se o trabalho está certo e se é o que foi pedido | Depende de tempo. Entrega grande demais não se revisa |
 
 **A fronteira são as proteções 3 e 5.** Só elas não dependem de a IA seguir a regra. Por isso a
@@ -153,7 +153,7 @@ Para a pessoa responsável:
 
 - **Compartilhe a pasta só com quem trabalha no projeto.** Prefira "leitor" a "editor" para quem
   só acompanha.
-- **Dê à ferramenta de IA só o acesso que a tarefa pede.** Se ela pode ler o seu Drive inteiro,
+- **Dê à ferramenta de IA só o acesso que a tarefa pede.** Se ela pode ler todos os seus arquivos,
   prefira anexar só os arquivos da pasta, ou use uma conta separada para o projeto.
 - **Não ligue à mesma ferramenta, na mesma conversa, o e-mail, a agenda e a pasta com dados
   privados** sem precisar das três coisas (seção 4).
@@ -164,5 +164,5 @@ Uma regra pode barrar o que devia passar, ou deixar passar o que devia barrar. N
 
 1. A IA não contorna a regra.
 2. A IA registra o caso no registro da sessão, em "Problemas e lições".
-3. A IA propõe o ajuste à pessoa responsável, que decide. O ajuste entra como decisão em
-   `04-DECISOES.md`.
+3. A IA propõe o ajuste à pessoa responsável, que decide. O ajuste entra como decisão na
+   pasta `decisoes/`.
