@@ -5,7 +5,8 @@
 - **Sessão anterior:** nenhuma (primeira sessão do modelo curto)
 - **Participantes:** o autor do modelo (pessoa responsável) e o Claude Code, agente de IA da
   Anthropic, numa sessão em nuvem
-- **Ferramenta grava na pasta:** não (a pasta foi montada fora do Drive e entregue em ZIP)
+- **Ferramenta grava na pasta:** não (a pasta foi montada fora do Drive, entregue em ZIP e depois
+  gravada no repositório `alyssonbruno/modelo-curto`)
 
 ## Pedidos
 
@@ -14,6 +15,9 @@
    > modelo curto, a ideia é que este modelo não more no Github, mas seja usado no Google Drive,
    > por pessoas que são de fora da área da TI; aproveite as ideias mas retire as automações do
    > github e checks feitos em python.
+2. > substitua o conteúdo do repositório modelo-curto
+3. > crie o README.md apontando para o 00-LEIA-ME
+4. > e crie a instrução principal AGENTS.md
 
 ## Objetivo
 
@@ -31,7 +35,11 @@ planejamento, com os anexos usados aqui.
 
 - `00-LEIA-ME.md`: o que é o modelo, como levá-lo ao Drive, a parte da pessoa responsável e o que
   mudou em relação ao modelo completo.
-- `01-INSTRUCOES-PARA-IA.md`: a porta de entrada da IA, para colar nas instruções da ferramenta.
+- `AGENTS.md`: a porta de entrada da IA, para colar nas instruções da ferramenta. Nasceu como
+  `01-INSTRUCOES-PARA-IA.md` e foi renomeado pelo pedido 4, com as referências dos outros arquivos.
+- `README.md`: a apresentação na página do GitHub, que aponta para o `00-LEIA-ME.md`.
+- O conteúdo do repositório `alyssonbruno/modelo-curto` foi trocado por esta pasta, num ramo de
+  trabalho com pull request em rascunho.
 - `02-ESTADO.md`, `03-REGRAS-DE-SEGURANCA.md` e `04-DECISOES.md`, com as decisões D001 a D006.
 - `procedimentos/`: sessão, proteção de dados, pesquisa com fontes, escrita simples, revisão e
   planejamento.
@@ -50,21 +58,23 @@ Nada.
 
 ## Decisões e porquês
 
-- (escolha da IA) As decisões ficam num arquivo só, e as seis primeiras estão como `Proposta`,
+- (escolha da IA) As decisões ficam num arquivo só. D001 a D004 e D006 estão como `Proposta`,
   porque a pessoa responsável ainda não as aceitou.
-- (escolha da IA) Os arquivos da raiz levam número (`00` a `04`) para aparecerem em ordem no
-  Drive.
-- (escolha da IA) O arquivo de instruções se chama `01-INSTRUCOES-PARA-IA.md` em vez de
-  `AGENTS.md`, porque poucas ferramentas procuram esse nome no Drive. A D005 explica.
+- (escolha da IA) Os arquivos da raiz levam número (`00`, `02` a `04`) para aparecerem em ordem
+  no Drive.
+- (pedido da pessoa responsável, pedido 4) As instruções principais ficam no `AGENTS.md`. A IA
+  tinha proposto `01-INSTRUCOES-PARA-IA.md`. O arquivo foi renomeado, e não copiado, para o texto
+  não existir em dois lugares. Por isso o número `01` ficou vago. A D005 passou a `Aceita`.
 - (escolha da IA) As pastas `rascunhos/` e `entregas/`, com o histórico de versões do Drive,
   fazem o papel dos ramos e do merge (D003).
 - (escolha da IA) O varredor de dados virou a lista de conferência da seção 5 das regras de
   segurança, aplicada pela pessoa responsável antes de o arquivo entrar na pasta (D004).
 - (escolha da IA) Os arquivos ficaram em Markdown, com a nota de que podem virar Documentos
   Google.
-- (escolha da IA) O modelo não foi gravado no repositório `alyssonbruno/modelo-curto` nem no
-  Drive, porque o pedido diz que ele não mora no GitHub e não diz em que Drive ele mora. A pasta
-  foi entregue em ZIP.
+- (pedido da pessoa responsável, pedido 2) A cópia mestra do modelo curto fica no repositório
+  `alyssonbruno/modelo-curto`, de onde se baixa o ZIP para levar ao Drive.
+- (escolha da IA) O `README.md` só apresenta o modelo e aponta para o `00-LEIA-ME.md`, que
+  continua sendo o texto para a pessoa. O `00-LEIA-ME.md` diz que ele pode ser apagado no Drive.
 
 ## Verificação
 
@@ -89,9 +99,8 @@ Nenhum.
 
 ## Pendências
 
-- [ ] (responsável) Aceitar, recusar ou mudar as decisões D001 a D006. (perguntar)
-- [ ] (responsável) Dizer onde mora a cópia mestra do modelo curto (qual Drive, ou o repositório
-  `modelo-curto`). (perguntar)
+- [ ] (responsável) Aceitar, recusar ou mudar as decisões D001 a D004 e D006. (perguntar)
+- [ ] (responsável) Revisar e aprovar o pull request do repositório `modelo-curto`.
 - [ ] (responsável) Testar o modelo numa sessão real, com a ferramenta que o público vai usar.
 
 ## Como desfazer

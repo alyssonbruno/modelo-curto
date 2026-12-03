@@ -9,13 +9,14 @@ Este painel mostra onde o trabalho está agora. O que cada sessão fez está nos
 
 A pasta é o modelo curto para trabalhar com IA generativa no Google Drive, sem git e sem
 programas. Ela traz as instruções para a IA, as regras de segurança, seis procedimentos, os
-formulários e as seis primeiras decisões, todas à espera de aceite.
+formulários e as seis primeiras decisões. Uma delas está aceita, e as outras cinco esperam
+aceite.
 
 Na primeira sessão do seu projeto, este painel passa a descrever o seu trabalho.
 
 ## O que está pronto
 
-- As instruções para a IA, as regras de segurança e o registro de decisões.
+- As instruções para a IA, no `AGENTS.md`, as regras de segurança e o registro de decisões.
 - Os procedimentos de sessão, proteção de dados, pesquisa com fontes, escrita simples, revisão e
   planejamento.
 - Os formulários de registro de sessão, ficha do projeto, nota de uso de IA, aviso de recusa,
@@ -28,12 +29,12 @@ Na primeira sessão do seu projeto, este painel passa a descrever o seu trabalho
 
 ## Pendências
 
-- [ ] (responsável) Aceitar, recusar ou mudar as decisões D001 a D006 de `04-DECISOES.md`.
-  (perguntar)
+- [ ] (responsável) Aceitar, recusar ou mudar as decisões D001 a D004 e D006 de
+  `04-DECISOES.md`. (perguntar)
 - [ ] (responsável) Testar o modelo numa sessão real, com a ferramenta de IA que o público vai
   usar, e anotar o que falhou.
 
 ## Decisões
 
-As decisões estão em `04-DECISOES.md`. Só valem as de situação `Aceita`. Hoje as seis estão como
-`Proposta`.
+As decisões estão em `04-DECISOES.md`. Só valem as de situação `Aceita`. Hoje só a D005 (instruções
+no `AGENTS.md`) está aceita. As outras cinco estão como `Proposta`.

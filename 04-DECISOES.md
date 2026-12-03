@@ -43,7 +43,7 @@ depois descobre aqui por que o trabalho é como é e o que vale hoje.
 | D002 | Trabalhar em sessões com registro e painel de estado | Proposta |
 | D003 | A pasta do Drive é a memória, e o histórico de versões guarda o passado | Proposta |
 | D004 | Proteger com regras escritas e com a conferência da pessoa responsável | Proposta |
-| D005 | Instruções num arquivo só, que aponta para os procedimentos | Proposta |
+| D005 | Instruções num arquivo só, que aponta para os procedimentos | Aceita |
 | D006 | Textos sob a licença CC BY 4.0 | Proposta |
 
 Atualize esta tabela a cada decisão nova e a cada mudança de situação.
@@ -135,25 +135,28 @@ pessoa responsável, e o modelo depende da atenção dela.
 
 ## D005: Instruções num arquivo só, que aponta para os procedimentos
 
-- **Situação:** Proposta
+- **Situação:** Aceita
 - **Data:** 2026-12-03
 - **Sessão:** 2026-12-03-01-criacao-do-modelo-curto
-- **Quem decidiu:** a IA, como proposta à espera de aceite
+- **Quem decidiu:** a pessoa responsável, com o pedido "crie a instrução principal AGENTS.md",
+  registrado no registro da sessão
 
 **Contexto.** As ferramentas de IA guardam instruções de jeitos diferentes. Instrução repetida em
 vários lugares diverge com o tempo.
 
 **Opções consideradas.** Escrever tudo no campo de instruções da ferramenta: fica preso a ela e
-tem limite de tamanho. Um arquivo `AGENTS.md`, como no modelo completo: poucas ferramentas o
-procuram no Drive. Um arquivo de instruções curto, numerado para aparecer no topo da pasta, que
-aponta para os procedimentos.
+tem limite de tamanho. Um arquivo numerado, `01-INSTRUCOES-PARA-IA.md`, para aparecer no topo da
+pasta: foi a primeira proposta, trocada pelo pedido da pessoa responsável. O `AGENTS.md`, como no
+modelo completo: é um formato aberto, que várias ferramentas procuram sozinhas quando a pasta é
+aberta no computador. Manter os dois arquivos: o texto se repetiria e divergiria.
 
-**Decisão.** As instruções ficam em `01-INSTRUCOES-PARA-IA.md`, que a pessoa cola no campo de
-instruções da ferramenta ou anexa à conversa. Cada regra mora por extenso num lugar só, e as
-instruções só apontam.
+**Decisão.** As instruções principais ficam no `AGENTS.md`, na raiz da pasta. A pessoa cola o
+texto dele no campo de instruções da ferramenta, ou o anexa à conversa. Cada regra mora por
+extenso num lugar só, e o `AGENTS.md` só aponta.
 
-**Consequências.** Ao mudar o arquivo de instruções, a pessoa cola de novo o texto na ferramenta.
-Se a ferramenta procurar um arquivo `AGENTS.md`, basta uma cópia com esse nome.
+**Consequências.** Ao mudar o `AGENTS.md`, a pessoa cola de novo o texto na ferramenta. No Drive,
+o `AGENTS.md` aparece depois dos arquivos numerados, e o `00-LEIA-ME.md` diz que ele é a porta de
+entrada da IA.
 
 ## D006: Textos sob a licença CC BY 4.0
 

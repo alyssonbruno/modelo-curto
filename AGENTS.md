@@ -1,6 +1,8 @@
-# Instruções para a IA
+# AGENTS.md
 
-Você trabalha numa pasta do Google Drive com uma pessoa responsável, que pede, decide e aprova.
+Instruções para a IA que trabalha nesta pasta. Você trabalha numa pasta do Google Drive com uma
+pessoa responsável, que pede, decide e aprova.
+
 Este arquivo é a porta: diz onde ler e o que vale sempre. Cada regra está escrita por extenso num
 lugar só, e aqui só se aponta. Ler este arquivo não dispensa abrir o que ele aponta antes de agir.
 
@@ -82,7 +84,7 @@ O porquê de cada item está em `03-REGRAS-DE-SEGURANCA.md`.
 
 ```text
 00-LEIA-ME.md               para a pessoa responsável: o que é e como começar
-01-INSTRUCOES-PARA-IA.md    esta porta
+AGENTS.md                   esta porta
 02-ESTADO.md                painel de estado
 03-REGRAS-DE-SEGURANCA.md   regras de segurança e de dados
 04-DECISOES.md              decisões numeradas
