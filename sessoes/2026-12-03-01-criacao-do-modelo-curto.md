@@ -18,6 +18,8 @@
 2. > substitua o conteúdo do repositório modelo-curto
 3. > crie o README.md apontando para o 00-LEIA-ME
 4. > e crie a instrução principal AGENTS.md
+5. > Deixe o 01-INSTRUCOES-PARA-IA.md deixe o AGENTS apenas como uma explicação para a IA de onde
+   > ela lê e como deve funcionar e que os detalhes está no 01-
 
 ## Objetivo
 
@@ -35,12 +37,14 @@ planejamento, com os anexos usados aqui.
 
 - `00-LEIA-ME.md`: o que é o modelo, como levá-lo ao Drive, a parte da pessoa responsável e o que
   mudou em relação ao modelo completo.
-- `AGENTS.md`: a porta de entrada da IA, para colar nas instruções da ferramenta. Nasceu como
-  `01-INSTRUCOES-PARA-IA.md` e foi renomeado pelo pedido 4, com as referências dos outros arquivos.
+- `01-INSTRUCOES-PARA-IA.md`: as instruções completas para a IA, para colar nas instruções da
+  ferramenta. O pedido 4 o renomeou para `AGENTS.md`, e o pedido 5 o trouxe de volta.
+- `AGENTS.md`: um resumo para a IA, sem regras próprias, que diz onde ler, como a pasta funciona e
+  que os detalhes estão no `01-INSTRUCOES-PARA-IA.md` (pedido 5).
 - `README.md`: a apresentação na página do GitHub, que aponta para o `00-LEIA-ME.md`.
 - O conteúdo do repositório `alyssonbruno/modelo-curto` foi trocado por esta pasta, num ramo de
   trabalho com pull request em rascunho.
-- `02-ESTADO.md`, `03-REGRAS-DE-SEGURANCA.md` e `04-DECISOES.md`, com as decisões D001 a D006.
+- `02-ESTADO.md`, `03-REGRAS-DE-SEGURANCA.md` e `04-DECISOES.md`, com as decisões D001 a D007.
 - `procedimentos/`: sessão, proteção de dados, pesquisa com fontes, escrita simples, revisão e
   planejamento.
 - `modelos/`: registro de sessão, ficha do projeto, nota de uso de IA, aviso de recusa,
@@ -60,11 +64,15 @@ Nada.
 
 - (escolha da IA) As decisões ficam num arquivo só. D001 a D004 e D006 estão como `Proposta`,
   porque a pessoa responsável ainda não as aceitou.
-- (escolha da IA) Os arquivos da raiz levam número (`00`, `02` a `04`) para aparecerem em ordem
-  no Drive.
-- (pedido da pessoa responsável, pedido 4) As instruções principais ficam no `AGENTS.md`. A IA
-  tinha proposto `01-INSTRUCOES-PARA-IA.md`. O arquivo foi renomeado, e não copiado, para o texto
-  não existir em dois lugares. Por isso o número `01` ficou vago. A D005 passou a `Aceita`.
+- (escolha da IA) Os arquivos da raiz levam número (`00` a `04`) para aparecerem em ordem no
+  Drive.
+- (pedido da pessoa responsável, pedido 4) As instruções principais foram para o `AGENTS.md`, por
+  renomeação do `01-INSTRUCOES-PARA-IA.md`. A D005 passou a `Aceita`.
+- (pedido da pessoa responsável, pedido 5) As instruções completas voltaram ao
+  `01-INSTRUCOES-PARA-IA.md`, e o `AGENTS.md` virou um resumo que aponta para ele. Como a D005 já
+  estava aceita, ela não foi editada: a D007 a substitui, como manda o começo de `04-DECISOES.md`.
+- (escolha da IA) O `AGENTS.md` não repete nenhuma regra e diz que, em caso de diferença, vale o
+  `01`. Assim os dois arquivos não divergem.
 - (escolha da IA) As pastas `rascunhos/` e `entregas/`, com o histórico de versões do Drive,
   fazem o papel dos ramos e do merge (D003).
 - (escolha da IA) O varredor de dados virou a lista de conferência da seção 5 das regras de
@@ -95,7 +103,9 @@ Nada.
 
 ## Problemas e lições
 
-Nenhum.
+- A IA renomeou o arquivo de instruções no pedido 4 sem perguntar se a pessoa responsável queria
+  trocar o arquivo ou só criar o `AGENTS.md`. O pedido 5 desfez a escolha. Lição: quando um pedido
+  admite duas leituras com efeitos diferentes na pasta, perguntar antes.
 
 ## Pendências
 

@@ -14,8 +14,9 @@ automações. Quem confere é você, com a ajuda de regras escritas.
 A IA não se lembra da conversa anterior. O que não foi salvo na pasta se perde. O modelo
 responde com quatro peças:
 
-- **Instruções num lugar só.** O arquivo `AGENTS.md` diz à IA onde ler cada coisa e o que ela
-  nunca faz. O nome segue um formato aberto, que várias ferramentas de IA procuram sozinhas.
+- **Instruções num lugar só.** O arquivo `01-INSTRUCOES-PARA-IA.md` diz à IA onde ler cada
+  coisa e o que ela nunca faz. O `AGENTS.md` é um resumo curto que aponta para ele. Esse nome
+  segue um formato aberto, que várias ferramentas de IA procuram sozinhas.
 - **Procedimentos escritos.** Cada arquivo da pasta `procedimentos/` ensina uma tarefa, passo a
   passo.
 - **Memória na pasta.** Cada conversa de trabalho deixa um registro em `sessoes/` e atualiza o
@@ -27,7 +28,8 @@ responde com quatro peças:
 
 ```text
 00-LEIA-ME.md                este arquivo, para você
-AGENTS.md                    as instruções para a IA: a porta de entrada
+AGENTS.md                    para a IA: onde ler e como a pasta funciona
+01-INSTRUCOES-PARA-IA.md     as instruções completas para a IA
 02-ESTADO.md                 o painel: onde o trabalho está e o que falta
 03-REGRAS-DE-SEGURANCA.md    o que a IA nunca faz e que dados não entram
 04-DECISOES.md               as decisões do projeto, numeradas
@@ -48,10 +50,11 @@ CREDITOS.md e LICENCA.md     autores das ideias e licença dos textos
    inteira ao Drive (no Drive, botão "Novo" e envio de pasta). Dê à pasta o nome do seu projeto.
 2. **Feche o compartilhamento.** Compartilhe a pasta só com quem trabalha no projeto. Nunca use
    "qualquer pessoa com o link".
-3. **Apresente a pasta à IA.** Copie o texto de `AGENTS.md` para o campo de instruções
-   personalizadas da sua ferramenta (o projeto, o Gem, o GPT personalizado ou o equivalente) e
-   dê a ela acesso à pasta. Se a ferramenta não tem esse campo, anexe o `AGENTS.md` e os arquivos
-   `02` a `04` no começo de cada conversa.
+3. **Apresente a pasta à IA.** Copie o texto de `01-INSTRUCOES-PARA-IA.md` para o campo de
+   instruções personalizadas da sua ferramenta (o projeto, o Gem, o GPT personalizado ou o
+   equivalente) e dê a ela acesso à pasta. Se a ferramenta não tem esse campo, anexe os arquivos
+   `01` a `04` no começo de cada conversa. O `AGENTS.md` não precisa ser colado: ele serve à
+   ferramenta que abre a pasta e procura esse nome sozinha.
 4. **Faça a primeira sessão.** Abra uma conversa e escreva: "Leia as instruções. Vamos adaptar o
    modelo ao meu projeto." A IA segue o procedimento `procedimentos/sessao.md`, pergunta o que
    precisa saber e propõe as mudanças: o painel passa a descrever o seu projeto, as pastas do seu

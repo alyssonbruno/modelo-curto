@@ -11,7 +11,7 @@ Nenhuma proteção basta sozinha. Cada uma pega o que a anterior deixou passar.
 
 | Proteção | Onde mora | O que pega | O que não pega |
 |---|---|---|---|
-| 1. Regra escrita | Este arquivo e o `AGENTS.md` | Orienta a IA antes de ela agir | Não impede nada: depende de a IA ler e seguir |
+| 1. Regra escrita | Este arquivo e o `01-INSTRUCOES-PARA-IA.md` | Orienta a IA antes de ela agir | Não impede nada: depende de a IA ler e seguir |
 | 2. Conferência da pessoa responsável | A lista da seção 5, aplicada antes de pôr um arquivo na pasta | O dado pessoal, sensível ou sigiloso, antes de a IA ler | Depende de atenção. Um nome no meio de um texto longo passa |
 | 3. Permissões do Drive | O compartilhamento da pasta e o acesso dado à ferramenta de IA | Quem vê e quem altera a pasta | Não lê o conteúdo |
 | 4. Histórico de versões do Drive | Cada arquivo guarda as versões anteriores | O arquivo estragado ou apagado por engano volta | Não desfaz um envio, uma publicação nem um compartilhamento |

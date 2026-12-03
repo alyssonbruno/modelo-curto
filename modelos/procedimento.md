@@ -2,7 +2,7 @@
 
 <!--
 Modelo para criar um procedimento novo. Copie para procedimentos/<nome-curto>.md e acrescente
-uma linha na tabela "Procedimentos" do AGENTS.md.
+uma linha na tabela "Procedimentos" de 01-INSTRUCOES-PARA-IA.md.
 
 Escreva um procedimento quando a mesma tarefa já foi feita mais de uma vez e a IA errou ou
 precisou de explicação. Parta de uma tarefa feita de verdade, com o registro da sessão aberto.
