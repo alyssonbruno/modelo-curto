@@ -38,6 +38,7 @@ fontes/                      a tabela das fontes consultadas
 recebidos/                   material que veio de fora, já conferido por você
 rascunhos/                   o trabalho em andamento
 entregas/                    as versões finais, aprovadas por você
+README.md                    a apresentação na página do GitHub (pode apagar no Drive)
 CREDITOS.md e LICENCA.md     autores das ideias e licença dos textos
 ```
 
