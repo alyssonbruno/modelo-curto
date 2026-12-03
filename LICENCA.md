@@ -6,7 +6,7 @@ Os textos desta pasta estão sob a licença Creative Commons Atribuição 4.0 In
 (CC BY 4.0). O [texto legal da licença](https://creativecommons.org/licenses/by/4.0/legalcode)
 está no sítio da Creative Commons, e o mesmo sítio tem uma
 [versão em português](https://creativecommons.org/licenses/by/4.0/legalcode.pt). O porquê está
-na decisão D006 de `04-DECISOES.md`.
+na decisão `decisoes/D006-licenca-cc-by-4-0.md`.
 
 Este modelo deriva do [modelo completo](https://github.com/alyssonbruno/modelo), do mesmo autor,
 cujos textos estão sob a mesma licença. Os textos foram resumidos e adaptados para uso sem git e

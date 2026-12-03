@@ -80,4 +80,4 @@ Cada achado traz o nível, o arquivo e o lugar, o que está lá, por que é prob
 | A conversa que escreveu releu o próprio trabalho e escreveu "revisado" | Escreva "conferido por quem escreveu" e peça a revisão em outra conversa |
 | Todos os apontamentos foram aceitos sem conferência | Confira um por um antes de mudar o texto |
 | Só o ponto apontado foi corrigido | Procure os casos iguais e diga quantos havia |
-| Ficou um arquivo "revisado" ao lado do original | Apague a cópia. A versão anterior está no histórico de versões do Drive |
+| Ficou um arquivo "revisado" ao lado do original | Apague a cópia. A versão anterior está no histórico de versões da pasta |

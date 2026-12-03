@@ -33,7 +33,7 @@ Não vou repetir, resumir nem usar esse conteúdo.
 
 O que cabe a você decidir:
 1. [Se for senha ou chave] Trocá-la na origem. Apagar o texto não desfaz a exposição.
-2. O que fazer com as versões antigas do arquivo no histórico do Drive.
+2. O que fazer com as versões antigas do arquivo no histórico de versões da pasta.
 3. Se o caso pede aviso a mais alguém.
 
 Vou registrar o ocorrido no registro da sessão, sem o dado.

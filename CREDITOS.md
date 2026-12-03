@@ -11,7 +11,7 @@ fontes.
 
 | Ideia | Autores | Ano | Fonte | Como entra aqui |
 |---|---|---|---|---|
-| Registro de decisão: um texto curto e numerado por decisão, guardado com o projeto | Michael Nygard | 2011 | [Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) | O formato de `04-DECISOES.md` e a regra de não apagar a decisão substituída |
+| Registro de decisão: um texto curto e numerado por decisão, guardado com o projeto | Michael Nygard | 2011 | [Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) | Um arquivo por decisão na pasta `decisoes/` e a regra de não apagar a decisão substituída |
 | Modelo de registro de decisão com opções consideradas e prós e contras | Oliver Kopp, Anita Armbruster e Olaf Zimmermann | 2017 a 2024 | [Markdown Architectural Decision Records (MADR)](https://adr.github.io/madr/) | A parte "Opções consideradas" de cada decisão |
 | Caderno de laboratório em projeto computacional: registro datado do que se fez, do que se concluiu e das ideias para depois | William Stafford Noble | 2009 | [A Quick Guide to Organizing Computational Biology Projects](https://doi.org/10.1371/journal.pcbi.1000424), PLoS Computational Biology 5(7): e1000424 | O registro de sessão |
 | Regras de registro para o caderno de laboratório de quem trabalha no computador | Santiago Schnell | 2015 | [Ten Simple Rules for a Computational Biologist's Laboratory Notebook](https://doi.org/10.1371/journal.pcbi.1004385), PLoS Computational Biology 11(9): e1004385 | A data e o contexto em cada registro, e o registro que não se apaga |

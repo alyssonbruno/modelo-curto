@@ -16,8 +16,10 @@ que mostra onde o projeto está. Este procedimento é o passo a passo.
 
 ## Abrir
 
-1. Leia, nesta ordem: o `02-ESTADO.md`, o registro mais recente de `sessoes/` e o
-   `04-DECISOES.md`. Só valem as decisões de situação `Aceita`.
+1. Leia, nesta ordem: o `02-ESTADO.md`, o registro mais recente de `sessoes/` e o índice
+   `decisoes/README.md`. Só valem as decisões de situação `Aceita`. Abra o arquivo de uma decisão
+   quando a tarefa tocar no assunto dela. Se um arquivo de `decisoes/` não estiver no índice, ou
+   estiver com outra situação, avise a pessoa responsável.
 2. Faça à pessoa responsável as perguntas que o registro anterior e o painel marcaram
    "(perguntar)". A resposta pode mudar o que você faria.
 3. Dê um nome à sessão: a data, o número da sessão no dia e o tema, em minúsculas e com hífens.
@@ -39,7 +41,7 @@ continue.
    primeiro e a consequência de cada uma. Junte as perguntas para esperar uma vez só. Registre em
    "Decisões e porquês" a pergunta, as opções e a resposta com as palavras dela. A escolha que é
    sua (nomes, organização) entra marcada "(escolha da IA)", com o porquê. Decisão importante vai
-   também para `04-DECISOES.md`.
+   também para um arquivo novo em `decisoes/`, com a linha no índice.
 7. **Entregas.** O trabalho fica em `rascunhos/`. A cada entrega pequena, atualize "O que foi
    feito" e "Em andamento".
 8. **Verificação.** Ao conferir algo, anote em "Verificado" o que conferiu, como e o resultado,
